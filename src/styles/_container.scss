@@ -1,8 +1,0 @@
-.container {
-  width: min(calc(100% - 40px), $container-max);
-  margin-inline: auto;
-
-  @include on-tablet {
-    width: min(calc(100% - 80px), $container-max);
-  }
-}
